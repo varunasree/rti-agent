@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+groq
+psycopg2-binary
+tavily-python
+streamlit
+python-dotenv
+reportlab
+requests
+apscheduler
+pandas
